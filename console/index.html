@@ -11,13 +11,19 @@
     <div class="meta" id="atlasMeta">loading…</div>
     <button id="runAtlas">RUN ATLAS SCAN</button>
   </header>
+  <nav id="breadcrumb" class="breadcrumb"></nav>
   <main>
     <section class="atlas-main">
       <div id="atlasProgress" class="scan-progress hidden">
         <div class="bar"><div id="atlasBar" class="fill"></div></div>
         <div id="atlasScanLabel" class="scan-label"></div>
       </div>
-      <div id="treemap" class="treemap"></div>
+      <div id="tmScroll" class="tm-scroll"><div id="treemap" class="treemap"></div></div>
+      <div id="detail" class="detail hidden"></div>
+      <div class="list-head">
+        <span class="lh-name">ENTITY</span><span class="lh-lane">LANE</span><span class="lh-state">STATE</span><span class="lh-size">SIZE</span><span class="lh-files">FILES</span><span class="lh-new">NEWEST</span>
+      </div>
+      <div id="entityList" class="entity-list"></div>
     </section>
     <aside class="rail">
       <section><h2>CONTRACT EDGES</h2><div id="edgeList"></div></section>
