@@ -60,5 +60,50 @@ app.whenReady().then(() => {
   mainWin = win;
 });
 
+function exportReport() {
+  const st = collectAtlas();
+  const a = st.atlas;
+  if (!a) return { ok: false, error: 'no snapshot to export — run a scan first' };
+  const ts = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
+  const dir = path.join(REPO, 'exports', ts);
+  fs.mkdirSync(dir, { recursive: true });
+
+  const fmt = b => b >= 1e9 ? (b / 1e9).toFixed(1) + ' GB' : b >= 1e6 ? (b / 1e6).toFixed(1) + ' MB' : b >= 1e3 ? (b / 1e3).toFixed(0) + ' KB' : (b || 0) + ' B';
+  const rows = [...(a.rows || [])].sort((x, y) => (y.bytes || 0) - (x.bytes || 0));
+  const prev = st.atlasPrev;
+  let deltaLines = ['need ≥2 snapshots'];
+  if (prev && prev.rows) {
+    const prevById = {}; prev.rows.forEach(r => { prevById[r.id] = r; });
+    deltaLines = rows.map(r => ({ id: r.id, d: r.bytes - ((prevById[r.id] || {}).bytes || 0), isNew: !prevById[r.id] }))
+      .filter(x => x.d !== 0 || x.isNew).sort((x, y) => Math.abs(y.d) - Math.abs(x.d)).slice(0, 25)
+      .map(x => `- ${x.id}: ${x.isNew ? 'NEW · ' : ''}${x.d > 0 ? '+' : ''}${fmt(Math.abs(x.d))}`);
+    if (!deltaLines.length) deltaLines = ['no change vs previous snapshot'];
+  }
+
+  const md = [
+    `# Sentinal Atlas — export ${ts}`,
+    ``,
+    `scan: ${a.generated_utc} | entities: ${a.entities} | total: ${fmt(a.total_bytes)} | edges: ${(a.edges || []).length} | skipped: ${a.skipped ?? 0} | errors: ${a.errors ?? 0}`,
+    `ops repo: ${a.ops_repo || '?'}`,
+    ``,
+    `## Entities by footprint`,
+    ...rows.map(r => `- **${r.name || r.id}** — ${fmt(r.bytes)} · ${r.files ?? '?'} files · ${r.lane}/${r.state} · \`${r.local_path || 'none'}\``),
+    ``,
+    `## Contract edges`,
+    ...((a.edges || []).length ? a.edges.map(e => `- ${e.from} → ${e.to} [${e.contract}]`) : ['none']),
+    ``,
+    `## Delta vs previous snapshot`,
+    ...deltaLines,
+  ].join('\n');
+
+  fs.writeFileSync(path.join(dir, 'REPORT.md'), md, 'utf8');
+  fs.writeFileSync(path.join(dir, 'latest.json'), JSON.stringify(a, null, 2), 'utf8');
+  return { ok: true, dir };
+}
+
 ipcMain.handle('get-atlas', () => collectAtlas());
 ipcMain.handle('run-atlas', () => runAtlas(mainWin));
+ipcMain.handle('export-report', () => {
+  try { return exportReport(); }
+  catch (e) { return { ok: false, error: String(e) }; }
+});

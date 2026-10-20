@@ -276,6 +276,13 @@ document.getElementById('runAtlas').onclick = async () => {
   refresh();
 };
 
+document.getElementById('exportBtn').onclick = async () => {
+  const m = document.getElementById('atlasMeta');
+  m.textContent = 'exporting…';
+  const r = await atlas.exportReport();
+  m.textContent = r.ok ? `exported → ${r.dir}` : `export failed: ${r.error}`;
+};
+
 atlas.onAtlasProgress(p => {
   document.getElementById('atlasBar').style.width = `${Math.round(p.i * 100 / p.total)}%`;
   document.getElementById('atlasScanLabel').textContent = `${p.i}/${p.total} — ${p.id}`;
