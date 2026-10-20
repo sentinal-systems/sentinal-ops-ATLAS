@@ -1,0 +1,26 @@
+* { box-sizing: border-box; margin: 0; }
+body { font-family: 'Cascadia Code', 'Consolas', monospace; background: #0a0d12; color: #cfe2f2; height: 100vh; display: flex; flex-direction: column; }
+header { display: flex; align-items: center; gap: 14px; padding: 10px 14px; border-bottom: 1px solid #1d2733; }
+h1 { font-size: 13px; letter-spacing: 3px; color: #5fd4ff; font-weight: 400; }
+.meta { font-size: 11px; color: #6b7d93; flex: 1; }
+button { background: #0e141c; color: #5fd4ff; border: 1px solid #2b4a63; padding: 5px 14px; cursor: pointer; font-size: 11px; letter-spacing: 1px; }
+button:hover { background: #12202e; }
+main { display: flex; flex: 1; overflow: hidden; }
+.atlas-main { flex: 1; display: flex; flex-direction: column; padding: 12px; overflow: hidden; }
+.scan-progress { margin-bottom: 8px; }
+.scan-progress .bar { height: 10px; background: #0d1420; border: 1px solid #1d2733; }
+.scan-progress .fill { height: 100%; width: 0%; background: #2b7fff; transition: width .15s linear; }
+.scan-progress .scan-label { font-size: 10px; color: #7ea4c4; margin-top: 3px; }
+.hidden { display: none !important; }
+.treemap { position: relative; flex: 1; overflow: hidden; background: #0a0e14; border: 1px solid #1d2733; }
+.tm-cell { position: absolute; border: 1px solid #2a3a4d; overflow: hidden; background: #0d1219; box-sizing: border-box; }
+.tm-head { display: flex; justify-content: space-between; gap: 6px; padding: 2px 6px; font-size: 10px; color: #cfe2f2; white-space: nowrap; overflow: hidden; }
+.tm-head b { font-weight: 400; overflow: hidden; text-overflow: ellipsis; }
+.tm-head span { color: #6b7d93; flex-shrink: 0; }
+.tm-kids { padding: 2px 6px; font-size: 9px; color: #5b7d93; line-height: 1.35; }
+.tm-kids i { color: #456; font-style: normal; float: right; }
+.rail { width: 340px; border-left: 1px solid #1d2733; padding: 12px; overflow-y: auto; display: flex; flex-direction: column; gap: 14px; }
+.rail h2 { font-size: 11px; letter-spacing: 2px; color: #7ea4c4; margin-bottom: 6px; }
+.edge { font-size: 11px; color: #8fa8c0; margin-bottom: 6px; }
+.edge .sub { display: block; color: #4a5d70; font-size: 10px; }
+#snapList .p { font-size: 10px; color: #5b7d93; }

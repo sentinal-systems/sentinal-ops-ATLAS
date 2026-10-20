@@ -1,0 +1,8 @@
+{
+  "name": "sentinal-ops-atlas",
+  "version": "0.1.0",
+  "description": "Sentinal Atlas - ecosystem cartographer. Reads the sentinal-ops registry; never feeds back into it.",
+  "main": "main.cjs",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "^33.0.0" }
+}

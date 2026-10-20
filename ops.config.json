@@ -1,0 +1,4 @@
+{
+  "ops_repo": "..\\sentinal-ops",
+  "note": "Path to the sentinal-ops system-of-record checkout (registry source). Relative to this repo root; absolute also allowed."
+}

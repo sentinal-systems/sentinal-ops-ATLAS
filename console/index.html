@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Sentinal Atlas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>SENTINAL ATLAS</h1>
+    <div class="meta" id="atlasMeta">loading…</div>
+    <button id="runAtlas">RUN ATLAS SCAN</button>
+  </header>
+  <main>
+    <section class="atlas-main">
+      <div id="atlasProgress" class="scan-progress hidden">
+        <div class="bar"><div id="atlasBar" class="fill"></div></div>
+        <div id="atlasScanLabel" class="scan-label"></div>
+      </div>
+      <div id="treemap" class="treemap"></div>
+    </section>
+    <aside class="rail">
+      <section><h2>CONTRACT EDGES</h2><div id="edgeList"></div></section>
+      <section><h2>DELTA vs PREV</h2><div id="deltaList"></div></section>
+      <section><h2>SNAPSHOTS</h2><div id="snapList"></div></section>
+    </aside>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>
