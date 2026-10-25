@@ -298,4 +298,6 @@ document.getElementById('tmScroll').addEventListener('wheel', e => {
 
 window.addEventListener('resize', () => { if (currentState) renderTreemap(currentState.atlas); });
 
-refresh();
+// open on whatever latest.json holds, then always run a fresh scan —
+// Atlas on stale truth is worse than Atlas on a 2-minute-old scan.
+refresh().then(() => document.getElementById('runAtlas').click());

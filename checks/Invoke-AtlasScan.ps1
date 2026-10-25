@@ -33,7 +33,10 @@ foreach ($f in (Get-ChildItem $regDir -Filter *.json | Where-Object Name -ne 'SC
 }
 Write-Host "loaded $($entities.Count) entities from $regDir"
 
-$script:Prune = @('.git','node_modules','bin','obj','.vs','dist','out','__pycache__','.next','target')
+# noise dirs pruned before descent + non-estate content excluded by name
+# (007 First Light: third-party AAA install that shares a drive root —
+#  never a Sentinal artifact, removed from the registry, kept out of scans)
+$script:Prune = @('.git','node_modules','bin','obj','.vs','dist','out','__pycache__','.next','target','007 First Light')
 
 function Walk-Pruned([string]$path, $acc, [string]$topName) {
   # Manual recursive walk — prunes noise dirs BEFORE descending so
