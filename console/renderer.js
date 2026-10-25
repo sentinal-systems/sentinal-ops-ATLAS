@@ -300,4 +300,6 @@ window.addEventListener('resize', () => { if (currentState) renderTreemap(curren
 
 // open on whatever latest.json holds, then always run a fresh scan —
 // Atlas on stale truth is worse than Atlas on a 2-minute-old scan.
-refresh().then(() => document.getElementById('runAtlas').click());
+// readonly (web/VPS surface): render the published bundle; scans run
+// on the estate, not here.
+refresh().then(() => { if (!window.atlas?.readonly) document.getElementById('runAtlas').click(); });
