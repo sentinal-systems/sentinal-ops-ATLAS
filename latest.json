@@ -1,11 +1,11 @@
 {
-    "generated_utc":  "2026-10-25T14:16:05.8290167Z",
+    "generated_utc":  "2026-10-25T23:05:48.9312655Z",
     "ops_repo":  "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops",
     "entities":  129,
     "skipped_no_path":  0,
     "errors":  0,
-    "total_bytes":  112935804272,
-    "total_files":  756927,
+    "total_bytes":  121572701418,
+    "total_files":  757379,
     "excluded":  ".git node_modules bin obj .vs dist out",
     "rows":  [
                  {
@@ -15,10 +15,10 @@
                      "state":  "archived",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  10592180437,
-                     "files":  91580,
+                     "bytes":  10592444582,
+                     "files":  91581,
                      "dirs":  12621,
-                     "newest_utc":  "2026-10-25T14:11:00.7084641Z",
+                     "newest_utc":  "2026-10-25T15:01:08.8392653Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".exe",
@@ -48,7 +48,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  10592180437
+                                          "bytes":  10592444582
                                       }
                                   ],
                      "git":  {
@@ -64,10 +64,10 @@
                      "state":  "archived",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  10592180437,
-                     "files":  91580,
+                     "bytes":  10592444582,
+                     "files":  91581,
                      "dirs":  12621,
-                     "newest_utc":  "2026-10-25T14:11:00.7084641Z",
+                     "newest_utc":  "2026-10-25T15:01:08.8392653Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".exe",
@@ -97,7 +97,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  10592180437
+                                          "bytes":  10592444582
                                       }
                                   ],
                      "git":  {
@@ -2044,31 +2044,47 @@
                      "lane":  "infra",
                      "state":  "r-d",
                      "parent":  null,
-                     "local_path":  "C:\\Users\\htsou\\homelab-tools",
-                     "bytes":  212183,
-                     "files":  13,
-                     "dirs":  6,
-                     "newest_utc":  "2026-05-13T20:30:04.0579874Z",
+                     "local_path":  "C:\\Users\\htsou\\Desktop\\Homelab Tools",
+                     "bytes":  8635524787,
+                     "files":  460,
+                     "dirs":  67,
+                     "newest_utc":  "2026-10-25T22:47:51.5076119Z",
                      "top_ext":  [
                                      {
-                                         "ext":  ".py",
-                                         "bytes":  211942
+                                         "ext":  ".bin",
+                                         "bytes":  8589934592
                                      },
                                      {
-                                         "ext":  ".bat",
-                                         "bytes":  241
+                                         "ext":  ".exe",
+                                         "bytes":  21963328
+                                     },
+                                     {
+                                         "ext":  ".png",
+                                         "bytes":  7657748
+                                     },
+                                     {
+                                         "ext":  ".zip",
+                                         "bytes":  4834625
+                                     },
+                                     {
+                                         "ext":  ".py",
+                                         "bytes":  4578231
+                                     },
+                                     {
+                                         "ext":  ".msi",
+                                         "bytes":  2842624
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  212183
+                                          "bytes":  8635524787
                                       }
                                   ],
                      "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
+                                 "is_repo":  true,
+                                 "dirty":  22,
+                                 "branch":  "main"
                              }
                  },
                  {
@@ -2078,10 +2094,10 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  10592180437,
-                     "files":  91580,
+                     "bytes":  10592444582,
+                     "files":  91581,
                      "dirs":  12621,
-                     "newest_utc":  "2026-10-25T14:11:00.7084641Z",
+                     "newest_utc":  "2026-10-25T15:01:08.8392653Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".exe",
@@ -2111,7 +2127,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  10592180437
+                                          "bytes":  10592444582
                                       }
                                   ],
                      "git":  {
@@ -2303,28 +2319,28 @@
                      "state":  "product",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\Desktop\\Sentinal-Doctrine",
-                     "bytes":  331310,
-                     "files":  116,
+                     "bytes":  331339,
+                     "files":  115,
                      "dirs":  2,
-                     "newest_utc":  "2026-10-21T12:22:28.8679970Z",
+                     "newest_utc":  "2026-10-25T22:58:51.7048980Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".json",
-                                         "bytes":  241749
+                                         "bytes":  240215
                                      },
                                      {
                                          "ext":  ".md",
-                                         "bytes":  66971
+                                         "bytes":  68437
                                      },
                                      {
                                          "ext":  ".mjs",
-                                         "bytes":  22590
+                                         "bytes":  22687
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  331310
+                                          "bytes":  331339
                                       }
                                   ],
                      "git":  {
@@ -3956,10 +3972,10 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  10592180437,
-                     "files":  91580,
+                     "bytes":  10592444582,
+                     "files":  91581,
                      "dirs":  12621,
-                     "newest_utc":  "2026-10-25T14:11:00.7084641Z",
+                     "newest_utc":  "2026-10-25T15:01:08.8392653Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".exe",
@@ -3989,7 +4005,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  10592180437
+                                          "bytes":  10592444582
                                       }
                                   ],
                      "git":  {
@@ -4005,10 +4021,10 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  10592180437,
-                     "files":  91580,
+                     "bytes":  10592444582,
+                     "files":  91581,
                      "dirs":  12621,
-                     "newest_utc":  "2026-10-25T14:11:00.7084641Z",
+                     "newest_utc":  "2026-10-25T15:01:08.8392653Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".exe",
@@ -4038,7 +4054,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  10592180437
+                                          "bytes":  10592444582
                                       }
                                   ],
                      "git":  {
@@ -5500,14 +5516,14 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops-atlas",
-                     "bytes":  1632923,
-                     "files":  17,
+                     "bytes":  1896711,
+                     "files":  18,
                      "dirs":  3,
-                     "newest_utc":  "2026-10-25T14:11:00.7084641Z",
+                     "newest_utc":  "2026-10-25T14:16:05.8923580Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".json",
-                                         "bytes":  1598287
+                                         "bytes":  1862075
                                      },
                                      {
                                          "ext":  ".js",
@@ -5533,12 +5549,12 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  1632923
+                                          "bytes":  1896711
                                       }
                                   ],
                      "git":  {
                                  "is_repo":  true,
-                                 "dirty":  4,
+                                 "dirty":  0,
                                  "branch":  "main"
                              }
                  },
