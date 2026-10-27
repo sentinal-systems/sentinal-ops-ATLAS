@@ -8,8 +8,9 @@
   const q = new URLSearchParams(location.search);
   let code = q.get('code') || sessionStorage.getItem('opsAdminCode') || '';
   if (code) sessionStorage.setItem('opsAdminCode', code);
+  const base = location.pathname.replace(/\/(sentinal-(ops|atlas))\/.*/, '');
   const api = (p) =>
-    fetch(p + (p.includes('?') ? '&' : '?') + 'code=' + encodeURIComponent(code))
+    fetch(base + p + (p.includes('?') ? '&' : '?') + 'code=' + encodeURIComponent(code))
       .then(r => r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)));
 
   if (!window.ops) {
