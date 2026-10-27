@@ -1,11 +1,11 @@
 {
-    "generated_utc":  "2026-10-27T15:19:49.5079078Z",
+    "generated_utc":  "2026-10-27T16:15:47.3888575Z",
     "ops_repo":  "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops",
     "entities":  129,
     "skipped_no_path":  0,
     "errors":  0,
-    "total_bytes":  135292815181,
-    "total_files":  759127,
+    "total_bytes":  140350580004,
+    "total_files":  759143,
     "excluded":  ".git node_modules bin obj .vs dist out",
     "rows":  [
                  {
@@ -15,14 +15,14 @@
                      "state":  "archived",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  12849633937,
-                     "files":  91873,
-                     "dirs":  12889,
-                     "newest_utc":  "2026-10-27T15:15:43.0751115Z",
+                     "bytes":  13693161434,
+                     "files":  91876,
+                     "dirs":  12890,
+                     "newest_utc":  "2026-10-27T16:12:28.9724856Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
-                                         "bytes":  3833340208
+                                         "bytes":  4676592735
                                      },
                                      {
                                          "ext":  ".exe",
@@ -48,7 +48,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  12849633937
+                                          "bytes":  13693161434
                                       }
                                   ],
                      "git":  {
@@ -64,14 +64,14 @@
                      "state":  "archived",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  12856015889,
-                     "files":  91873,
-                     "dirs":  12889,
-                     "newest_utc":  "2026-10-27T15:16:10.9778045Z",
+                     "bytes":  13700602906,
+                     "files":  91876,
+                     "dirs":  12890,
+                     "newest_utc":  "2026-10-27T16:12:55.2339250Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
-                                         "bytes":  3839722160
+                                         "bytes":  4684034207
                                      },
                                      {
                                          "ext":  ".exe",
@@ -97,7 +97,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  12856015889
+                                          "bytes":  13700602906
                                       }
                                   ],
                      "git":  {
@@ -165,7 +165,7 @@
                      "bytes":  1290417045,
                      "files":  5205,
                      "dirs":  851,
-                     "newest_utc":  "2026-10-27T12:19:48.5885756Z",
+                     "newest_utc":  "2026-10-27T16:10:31.2106495Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".obj",
@@ -350,7 +350,7 @@
                      "bytes":  2301851560,
                      "files":  21514,
                      "dirs":  4564,
-                     "newest_utc":  "2026-10-27T15:13:43.4495576Z",
+                     "newest_utc":  "2026-10-27T16:06:31.1824551Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".exe",
@@ -1999,7 +1999,7 @@
                      "bytes":  15720000,
                      "files":  430,
                      "dirs":  156,
-                     "newest_utc":  "2026-10-27T12:25:28.0927950Z",
+                     "newest_utc":  "2026-10-27T16:12:28.9724856Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".obj",
@@ -2094,14 +2094,14 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  12874643153,
-                     "files":  91873,
-                     "dirs":  12889,
-                     "newest_utc":  "2026-10-27T15:17:39.5980226Z",
+                     "bytes":  13716336986,
+                     "files":  91876,
+                     "dirs":  12890,
+                     "newest_utc":  "2026-10-27T16:13:51.5505334Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
-                                         "bytes":  3858349424
+                                         "bytes":  4699768287
                                      },
                                      {
                                          "ext":  ".exe",
@@ -2127,7 +2127,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  12874643153
+                                          "bytes":  13716336986
                                       }
                                   ],
                      "git":  {
@@ -2531,7 +2531,7 @@
                      "bytes":  19263374,
                      "files":  851,
                      "dirs":  233,
-                     "newest_utc":  "2026-10-27T12:24:48.9225242Z",
+                     "newest_utc":  "2026-10-27T16:12:19.7164467Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".obj",
@@ -3828,7 +3828,7 @@
                      "bytes":  20283998437,
                      "files":  8228,
                      "dirs":  3470,
-                     "newest_utc":  "2026-10-27T12:53:02.2520000Z",
+                     "newest_utc":  "2026-10-27T15:45:52.8866591Z",
                      "top_ext":  [
                                      {
                                          "ext":  "(none)",
@@ -3972,14 +3972,14 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  12893388480,
-                     "files":  91873,
-                     "dirs":  12889,
-                     "newest_utc":  "2026-10-27T15:19:01.8012674Z",
+                     "bytes":  13735430746,
+                     "files":  91876,
+                     "dirs":  12890,
+                     "newest_utc":  "2026-10-27T16:15:01.5555326Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
-                                         "bytes":  3877094751
+                                         "bytes":  4718862047
                                      },
                                      {
                                          "ext":  ".exe",
@@ -4005,7 +4005,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  12893388480
+                                          "bytes":  13735430746
                                       }
                                   ],
                      "git":  {
@@ -4021,14 +4021,14 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  12897112064,
-                     "files":  91873,
-                     "dirs":  12889,
-                     "newest_utc":  "2026-10-27T15:19:18.6288192Z",
+                     "bytes":  13739509082,
+                     "files":  91876,
+                     "dirs":  12890,
+                     "newest_utc":  "2026-10-27T16:15:15.9353687Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
-                                         "bytes":  3880818335
+                                         "bytes":  4722940383
                                      },
                                      {
                                          "ext":  ".exe",
@@ -4054,7 +4054,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  12897112064
+                                          "bytes":  13739509082
                                       }
                                   ],
                      "git":  {
@@ -5173,14 +5173,14 @@
                      "state":  "r-d",
                      "parent":  "sentinal-sound",
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\ResonateX",
-                     "bytes":  3895082482,
+                     "bytes":  4738332452,
                      "files":  251,
                      "dirs":  271,
-                     "newest_utc":  "2026-10-27T15:19:45.9070128Z",
+                     "newest_utc":  "2026-10-27T16:15:42.4231488Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
-                                         "bytes":  3887176927
+                                         "bytes":  4730426847
                                      },
                                      {
                                          "ext":  ".apk",
@@ -5206,7 +5206,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  3895082482
+                                          "bytes":  4738332452
                                       }
                                   ],
                      "git":  {
@@ -5274,7 +5274,7 @@
                      "bytes":  90752148,
                      "files":  823,
                      "dirs":  262,
-                     "newest_utc":  "2026-10-27T15:19:06.0910403Z",
+                     "newest_utc":  "2026-10-27T15:59:30.7151986Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".obj",
@@ -5516,14 +5516,14 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops-atlas",
-                     "bytes":  2163873,
-                     "files":  20,
+                     "bytes":  2428509,
+                     "files":  21,
                      "dirs":  3,
-                     "newest_utc":  "2026-10-25T23:31:25.8023372Z",
+                     "newest_utc":  "2026-10-27T15:19:49.5517982Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".json",
-                                         "bytes":  2127497
+                                         "bytes":  2392133
                                      },
                                      {
                                          "ext":  ".js",
@@ -5549,7 +5549,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  2163873
+                                          "bytes":  2428509
                                       }
                                   ],
                      "git":  {
@@ -5663,10 +5663,10 @@
                      "state":  "released",
                      "parent":  "resonatex",
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\SentinalHall",
-                     "bytes":  11460308,
+                     "bytes":  11462894,
                      "files":  211,
                      "dirs":  10,
-                     "newest_utc":  "2026-10-27T14:50:33.4685106Z",
+                     "newest_utc":  "2026-10-27T15:36:47.3546662Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".glsl",
@@ -5678,7 +5678,7 @@
                                      },
                                      {
                                          "ext":  ".js",
-                                         "bytes":  217536
+                                         "bytes":  220122
                                      },
                                      {
                                          "ext":  ".json",
@@ -5696,12 +5696,12 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  11460308
+                                          "bytes":  11462894
                                       }
                                   ],
                      "git":  {
                                  "is_repo":  true,
-                                 "dirty":  0,
+                                 "dirty":  4,
                                  "branch":  "main"
                              }
                  }
