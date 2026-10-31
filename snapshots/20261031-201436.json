@@ -4,7 +4,7 @@
     "entities":  130,
     "skipped_no_path":  0,
     "errors":  0,
-    "total_bytes":  169984369620,
+    "total_bytes":  169984369557,
     "total_files":  761405,
     "excluded":  ".git node_modules bin obj .vs dist out",
     "rows":  [
@@ -15,10 +15,10 @@
                      "state":  "archived",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  18497894845,
+                     "bytes":  18497894782,
                      "files":  92252,
                      "dirs":  12954,
-                     "newest_utc":  "2026-10-31T20:10:52.0687402Z",
+                     "newest_utc":  "2026-10-31T20:11:06.7880000Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
@@ -48,7 +48,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  18497894845
+                                          "bytes":  18497894782
                                       }
                                   ],
                      "git":  {
