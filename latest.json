@@ -1,11 +1,11 @@
 {
-    "generated_utc":  "2026-11-01T21:25:12.7015441Z",
+    "generated_utc":  "2026-11-05T17:09:15.4504496Z",
     "ops_repo":  "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops",
-    "entities":  130,
-    "skipped_no_path":  0,
+    "entities":  117,
+    "skipped_no_path":  15,
     "errors":  0,
-    "total_bytes":  170127595224,
-    "total_files":  761422,
+    "total_bytes":  167831921819,
+    "total_files":  734299,
     "excluded":  ".git node_modules bin obj .vs dist out",
     "rows":  [
                  {
@@ -15,10 +15,10 @@
                      "state":  "archived",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  18526432680,
-                     "files":  92255,
-                     "dirs":  12954,
-                     "newest_utc":  "2026-11-01T21:22:16.8411978Z",
+                     "bytes":  18755640632,
+                     "files":  92315,
+                     "dirs":  12972,
+                     "newest_utc":  "2026-11-05T17:01:11.3802791Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
@@ -33,22 +33,22 @@
                                          "bytes":  1011663572
                                      },
                                      {
+                                         "ext":  ".zip",
+                                         "bytes":  673950161
+                                     },
+                                     {
                                          "ext":  ".onnx",
                                          "bytes":  605500239
                                      },
                                      {
                                          "ext":  ".data",
                                          "bytes":  605159424
-                                     },
-                                     {
-                                         "ext":  ".obj",
-                                         "bytes":  599791730
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  18526432680
+                                          "bytes":  18755640632
                                       }
                                   ],
                      "git":  {
@@ -64,10 +64,10 @@
                      "state":  "archived",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  18526432680,
-                     "files":  92255,
-                     "dirs":  12954,
-                     "newest_utc":  "2026-11-01T21:22:16.8411978Z",
+                     "bytes":  18755640632,
+                     "files":  92315,
+                     "dirs":  12972,
+                     "newest_utc":  "2026-11-05T17:01:11.3802791Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
@@ -82,22 +82,22 @@
                                          "bytes":  1011663572
                                      },
                                      {
+                                         "ext":  ".zip",
+                                         "bytes":  673950161
+                                     },
+                                     {
                                          "ext":  ".onnx",
                                          "bytes":  605500239
                                      },
                                      {
                                          "ext":  ".data",
                                          "bytes":  605159424
-                                     },
-                                     {
-                                         "ext":  ".obj",
-                                         "bytes":  599791730
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  18526432680
+                                          "bytes":  18755640632
                                       }
                                   ],
                      "git":  {
@@ -147,306 +147,6 @@
                                       {
                                           "name":  "(root)",
                                           "bytes":  3382311
-                                      }
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project",
-                     "name":  "windsurf-project",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project",
-                     "bytes":  1290417045,
-                     "files":  5205,
-                     "dirs":  851,
-                     "newest_utc":  "2026-11-01T20:58:44.8489689Z",
-                     "top_ext":  [
-                                     {
-                                         "ext":  ".obj",
-                                         "bytes":  528866942
-                                     },
-                                     {
-                                         "ext":  ".pdb",
-                                         "bytes":  387973872
-                                     },
-                                     {
-                                         "ext":  ".ilk",
-                                         "bytes":  155134726
-                                     },
-                                     {
-                                         "ext":  ".exe",
-                                         "bytes":  80418816
-                                     },
-                                     {
-                                         "ext":  ".h",
-                                         "bytes":  23834011
-                                     },
-                                     {
-                                         "ext":  ".log",
-                                         "bytes":  23673328
-                                     }
-                                 ],
-                     "children":  [
-                                      {
-                                          "name":  "(root)",
-                                          "bytes":  1290417045
-                                      }
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-2",
-                     "name":  "windsurf-project-2",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-2",
-                     "bytes":  0,
-                     "files":  0,
-                     "dirs":  0,
-                     "newest_utc":  null,
-                     "top_ext":  [
-
-                                 ],
-                     "children":  [
-
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-3",
-                     "name":  "windsurf-project-3",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-3",
-                     "bytes":  0,
-                     "files":  0,
-                     "dirs":  0,
-                     "newest_utc":  null,
-                     "top_ext":  [
-
-                                 ],
-                     "children":  [
-
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-4",
-                     "name":  "windsurf-project-4",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-4",
-                     "bytes":  9775951,
-                     "files":  9,
-                     "dirs":  1,
-                     "newest_utc":  "2026-05-14T17:43:20.8721399Z",
-                     "top_ext":  [
-                                     {
-                                         "ext":  ".dll",
-                                         "bytes":  7040000
-                                     },
-                                     {
-                                         "ext":  ".zip",
-                                         "bytes":  2730247
-                                     },
-                                     {
-                                         "ext":  ".ini",
-                                         "bytes":  3390
-                                     },
-                                     {
-                                         "ext":  "(none)",
-                                         "bytes":  2314
-                                     }
-                                 ],
-                     "children":  [
-                                      {
-                                          "name":  "(root)",
-                                          "bytes":  9775951
-                                      }
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-5",
-                     "name":  "windsurf-project-5",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-5",
-                     "bytes":  6671365,
-                     "files":  488,
-                     "dirs":  80,
-                     "newest_utc":  "2026-05-18T22:01:54.5180469Z",
-                     "top_ext":  [
-                                     {
-                                         "ext":  ".py",
-                                         "bytes":  4599995
-                                     },
-                                     {
-                                         "ext":  ".exe",
-                                         "bytes":  1554012
-                                     },
-                                     {
-                                         "ext":  ".pem",
-                                         "bytes":  272441
-                                     },
-                                     {
-                                         "ext":  "(none)",
-                                         "bytes":  140016
-                                     },
-                                     {
-                                         "ext":  ".txt",
-                                         "bytes":  45755
-                                     },
-                                     {
-                                         "ext":  ".apache",
-                                         "bytes":  20348
-                                     }
-                                 ],
-                     "children":  [
-                                      {
-                                          "name":  "(root)",
-                                          "bytes":  6671365
-                                      }
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-6",
-                     "name":  "windsurf-project-6",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-6",
-                     "bytes":  2301852821,
-                     "files":  21515,
-                     "dirs":  4565,
-                     "newest_utc":  "2026-11-01T20:58:02.7639290Z",
-                     "top_ext":  [
-                                     {
-                                         "ext":  ".exe",
-                                         "bytes":  1429659416
-                                     },
-                                     {
-                                         "ext":  ".zip",
-                                         "bytes":  212993229
-                                     },
-                                     {
-                                         "ext":  ".html",
-                                         "bytes":  173761556
-                                     },
-                                     {
-                                         "ext":  ".apk",
-                                         "bytes":  170761736
-                                     },
-                                     {
-                                         "ext":  ".jar",
-                                         "bytes":  145922516
-                                     },
-                                     {
-                                         "ext":  ".dex",
-                                         "bytes":  58852136
-                                     }
-                                 ],
-                     "children":  [
-                                      {
-                                          "name":  "(root)",
-                                          "bytes":  2301852821
-                                      }
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-7",
-                     "name":  "windsurf-project-7",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-7",
-                     "bytes":  38133,
-                     "files":  3,
-                     "dirs":  0,
-                     "newest_utc":  "2026-05-25T13:00:20.4032365Z",
-                     "top_ext":  [
-                                     {
-                                         "ext":  ".md",
-                                         "bytes":  38133
-                                     }
-                                 ],
-                     "children":  [
-                                      {
-                                          "name":  "(root)",
-                                          "bytes":  38133
-                                      }
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-8",
-                     "name":  "windsurf-project-8",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-8",
-                     "bytes":  202605,
-                     "files":  31,
-                     "dirs":  3,
-                     "newest_utc":  "2026-06-03T00:06:39.0217037Z",
-                     "top_ext":  [
-                                     {
-                                         "ext":  ".rs",
-                                         "bytes":  194019
-                                     },
-                                     {
-                                         "ext":  ".md",
-                                         "bytes":  7716
-                                     },
-                                     {
-                                         "ext":  ".toml",
-                                         "bytes":  870
-                                     }
-                                 ],
-                     "children":  [
-                                      {
-                                          "name":  "(root)",
-                                          "bytes":  202605
                                       }
                                   ],
                      "git":  {
@@ -901,193 +601,6 @@
                                       {
                                           "name":  "(root)",
                                           "bytes":  145588
-                                      }
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-e",
-                     "name":  "windsurf-project (E:)",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "E:\\CascadeProjects\\windsurf-project",
-                     "bytes":  0,
-                     "files":  0,
-                     "dirs":  0,
-                     "newest_utc":  null,
-                     "top_ext":  [
-
-                                 ],
-                     "children":  [
-
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-2-e",
-                     "name":  "windsurf-project-2 (E:)",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "E:\\CascadeProjects\\windsurf-project-2",
-                     "bytes":  0,
-                     "files":  0,
-                     "dirs":  0,
-                     "newest_utc":  null,
-                     "top_ext":  [
-
-                                 ],
-                     "children":  [
-
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-3-e",
-                     "name":  "windsurf-project-3 (E:)",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "E:\\CascadeProjects\\windsurf-project-3",
-                     "bytes":  0,
-                     "files":  0,
-                     "dirs":  0,
-                     "newest_utc":  null,
-                     "top_ext":  [
-
-                                 ],
-                     "children":  [
-
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-4-e",
-                     "name":  "windsurf-project-4 (E:)",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "E:\\CascadeProjects\\windsurf-project-4",
-                     "bytes":  0,
-                     "files":  0,
-                     "dirs":  0,
-                     "newest_utc":  null,
-                     "top_ext":  [
-
-                                 ],
-                     "children":  [
-
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-5-e",
-                     "name":  "windsurf-project-5 (E:)",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "E:\\CascadeProjects\\windsurf-project-5",
-                     "bytes":  0,
-                     "files":  0,
-                     "dirs":  0,
-                     "newest_utc":  null,
-                     "top_ext":  [
-
-                                 ],
-                     "children":  [
-
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-6-e",
-                     "name":  "windsurf-project-6 (E:)",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "E:\\CascadeProjects\\windsurf-project-6",
-                     "bytes":  0,
-                     "files":  0,
-                     "dirs":  0,
-                     "newest_utc":  null,
-                     "top_ext":  [
-
-                                 ],
-                     "children":  [
-
-                                  ],
-                     "git":  {
-                                 "is_repo":  false,
-                                 "dirty":  0,
-                                 "branch":  null
-                             }
-                 },
-                 {
-                     "id":  "windsurf-project-d",
-                     "name":  "windsurf-project (D:)",
-                     "lane":  "archived",
-                     "state":  "archived",
-                     "parent":  "windsurf-spikes",
-                     "local_path":  "D:\\CascadeProjects\\windsurf-project",
-                     "bytes":  99451580,
-                     "files":  371,
-                     "dirs":  41,
-                     "newest_utc":  "2026-04-13T13:57:16.0000000Z",
-                     "top_ext":  [
-                                     {
-                                         "ext":  ".dll",
-                                         "bytes":  56795056
-                                     },
-                                     {
-                                         "ext":  ".exe",
-                                         "bytes":  33359377
-                                     },
-                                     {
-                                         "ext":  ".zip",
-                                         "bytes":  4834634
-                                     },
-                                     {
-                                         "ext":  ".xml",
-                                         "bytes":  2019105
-                                     },
-                                     {
-                                         "ext":  ".html",
-                                         "bytes":  1261099
-                                     },
-                                     {
-                                         "ext":  ".md",
-                                         "bytes":  429453
-                                     }
-                                 ],
-                     "children":  [
-                                      {
-                                          "name":  "(root)",
-                                          "bytes":  99451580
                                       }
                                   ],
                      "git":  {
@@ -1999,7 +1512,7 @@
                      "bytes":  15720000,
                      "files":  430,
                      "dirs":  156,
-                     "newest_utc":  "2026-10-27T16:48:58.8078265Z",
+                     "newest_utc":  "2026-11-03T20:50:31.5005786Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".obj",
@@ -2094,10 +1607,10 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  18526432680,
-                     "files":  92255,
-                     "dirs":  12954,
-                     "newest_utc":  "2026-11-01T21:22:16.8411978Z",
+                     "bytes":  18755640632,
+                     "files":  92315,
+                     "dirs":  12972,
+                     "newest_utc":  "2026-11-05T17:01:11.3802791Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
@@ -2112,22 +1625,22 @@
                                          "bytes":  1011663572
                                      },
                                      {
+                                         "ext":  ".zip",
+                                         "bytes":  673950161
+                                     },
+                                     {
                                          "ext":  ".onnx",
                                          "bytes":  605500239
                                      },
                                      {
                                          "ext":  ".data",
                                          "bytes":  605159424
-                                     },
-                                     {
-                                         "ext":  ".obj",
-                                         "bytes":  599791730
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  18526432680
+                                          "bytes":  18755640632
                                       }
                                   ],
                      "git":  {
@@ -2531,7 +2044,7 @@
                      "bytes":  19263374,
                      "files":  851,
                      "dirs":  233,
-                     "newest_utc":  "2026-11-01T20:57:05.0774239Z",
+                     "newest_utc":  "2026-11-03T20:49:02.6898401Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".obj",
@@ -3773,13 +3286,13 @@
                      "id":  "codesurfer-mobileide",
                      "name":  "CodeSurfer MobileIDE",
                      "lane":  "pipeline",
-                     "state":  "internal-alpha",
+                     "state":  "r-d",
                      "parent":  null,
                      "local_path":  "E:\\CodeSurfer-MobileIDE",
-                     "bytes":  5320876665,
-                     "files":  4208,
-                     "dirs":  1010,
-                     "newest_utc":  "2026-09-10T21:04:38.6432083Z",
+                     "bytes":  5325300777,
+                     "files":  4350,
+                     "dirs":  1156,
+                     "newest_utc":  "2026-11-02T00:12:33.9891998Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".gguf",
@@ -3809,7 +3322,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  5320876665
+                                          "bytes":  5325300777
                                       }
                                   ],
                      "git":  {
@@ -3825,10 +3338,10 @@
                      "state":  "archived",
                      "parent":  "codesurfer-mobileide",
                      "local_path":  "E:\\codesurfer_mobile",
-                     "bytes":  20283994019,
+                     "bytes":  20283998437,
                      "files":  8228,
                      "dirs":  3470,
-                     "newest_utc":  "2026-10-27T16:57:57.3261952Z",
+                     "newest_utc":  "2026-11-03T21:16:37.6105441Z",
                      "top_ext":  [
                                      {
                                          "ext":  "(none)",
@@ -3858,7 +3371,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  20283994019
+                                          "bytes":  20283998437
                                       }
                                   ],
                      "git":  {
@@ -3972,10 +3485,10 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  18526432680,
-                     "files":  92255,
-                     "dirs":  12954,
-                     "newest_utc":  "2026-11-01T21:22:16.8411978Z",
+                     "bytes":  18755640632,
+                     "files":  92315,
+                     "dirs":  12972,
+                     "newest_utc":  "2026-11-05T17:01:11.3802791Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
@@ -3990,22 +3503,22 @@
                                          "bytes":  1011663572
                                      },
                                      {
+                                         "ext":  ".zip",
+                                         "bytes":  673950161
+                                     },
+                                     {
                                          "ext":  ".onnx",
                                          "bytes":  605500239
                                      },
                                      {
                                          "ext":  ".data",
                                          "bytes":  605159424
-                                     },
-                                     {
-                                         "ext":  ".obj",
-                                         "bytes":  599791730
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  18526432680
+                                          "bytes":  18755640632
                                       }
                                   ],
                      "git":  {
@@ -4021,10 +3534,10 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  18526432680,
-                     "files":  92255,
-                     "dirs":  12954,
-                     "newest_utc":  "2026-11-01T21:22:16.8411978Z",
+                     "bytes":  18755640632,
+                     "files":  92315,
+                     "dirs":  12972,
+                     "newest_utc":  "2026-11-05T17:01:11.3802791Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
@@ -4039,22 +3552,22 @@
                                          "bytes":  1011663572
                                      },
                                      {
+                                         "ext":  ".zip",
+                                         "bytes":  673950161
+                                     },
+                                     {
                                          "ext":  ".onnx",
                                          "bytes":  605500239
                                      },
                                      {
                                          "ext":  ".data",
                                          "bytes":  605159424
-                                     },
-                                     {
-                                         "ext":  ".obj",
-                                         "bytes":  599791730
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  18526432680
+                                          "bytes":  18755640632
                                       }
                                   ],
                      "git":  {
@@ -5124,10 +4637,10 @@
                      "state":  "released",
                      "parent":  "sentinal-sound",
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer",
-                     "bytes":  1740281022,
+                     "bytes":  1740282333,
                      "files":  923,
                      "dirs":  55,
-                     "newest_utc":  "2026-10-20T11:51:25.1207217Z",
+                     "newest_utc":  "2026-11-05T14:48:39.8761597Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".onnx",
@@ -5157,7 +4670,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  1740281022
+                                          "bytes":  1740282333
                                       }
                                   ],
                      "git":  {
@@ -5173,10 +4686,10 @@
                      "state":  "r-d",
                      "parent":  "sentinal-sound",
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\ResonateX",
-                     "bytes":  9466030737,
-                     "files":  252,
+                     "bytes":  9466034053,
+                     "files":  253,
                      "dirs":  272,
-                     "newest_utc":  "2026-11-01T20:57:14.1940000Z",
+                     "newest_utc":  "2026-11-05T16:54:45.1760000Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".out",
@@ -5206,7 +4719,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  9466030737
+                                          "bytes":  9466034053
                                       }
                                   ],
                      "git":  {
@@ -5274,7 +4787,7 @@
                      "bytes":  90752148,
                      "files":  823,
                      "dirs":  262,
-                     "newest_utc":  "2026-11-01T20:56:34.0597100Z",
+                     "newest_utc":  "2026-11-03T20:51:15.2278317Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".obj",
@@ -5369,18 +4882,22 @@
                      "state":  "product",
                      "parent":  null,
                      "local_path":  "D:\\Home Projects\\Sentinal-Systems-website",
-                     "bytes":  1424739887,
-                     "files":  79,
+                     "bytes":  1685169340,
+                     "files":  83,
                      "dirs":  15,
-                     "newest_utc":  "2026-10-29T13:25:27.0295697Z",
+                     "newest_utc":  "2026-11-05T16:49:03.7597425Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".exe",
-                                         "bytes":  1260159165
+                                         "bytes":  1492589936
                                      },
                                      {
                                          "ext":  ".zip",
                                          "bytes":  161410686
+                                     },
+                                     {
+                                         "ext":  ".apk",
+                                         "bytes":  27985919
                                      },
                                      {
                                          "ext":  ".png",
@@ -5392,17 +4909,13 @@
                                      },
                                      {
                                          "ext":  ".tsx",
-                                         "bytes":  144628
-                                     },
-                                     {
-                                         "ext":  ".json",
-                                         "bytes":  120021
+                                         "bytes":  155830
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  1424739887
+                                          "bytes":  1685169340
                                       }
                                   ],
                      "git":  {
@@ -5516,14 +5029,14 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops-atlas",
-                     "bytes":  3229387,
-                     "files":  24,
+                     "bytes":  3496370,
+                     "files":  25,
                      "dirs":  3,
-                     "newest_utc":  "2026-10-31T20:22:33.4357252Z",
+                     "newest_utc":  "2026-11-01T21:25:12.7654294Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".json",
-                                         "bytes":  3192926
+                                         "bytes":  3459909
                                      },
                                      {
                                          "ext":  ".js",
@@ -5549,7 +5062,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  3229387
+                                          "bytes":  3496370
                                       }
                                   ],
                      "git":  {
@@ -5565,10 +5078,10 @@
                      "state":  "product",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer",
-                     "bytes":  1740281022,
+                     "bytes":  1740282333,
                      "files":  923,
                      "dirs":  55,
-                     "newest_utc":  "2026-10-20T11:51:25.1207217Z",
+                     "newest_utc":  "2026-11-05T14:48:39.8761597Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".onnx",
@@ -5598,7 +5111,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  1740281022
+                                          "bytes":  1740282333
                                       }
                                   ],
                      "git":  {
@@ -5614,10 +5127,10 @@
                      "state":  "r-d",
                      "parent":  "resonatex",
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\SonosBridge",
-                     "bytes":  87024,
-                     "files":  14,
+                     "bytes":  89363,
+                     "files":  15,
                      "dirs":  2,
-                     "newest_utc":  "2026-10-21T18:07:04.4236525Z",
+                     "newest_utc":  "2026-11-03T20:50:17.6815160Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".json",
@@ -5632,12 +5145,12 @@
                                          "bytes":  10575
                                      },
                                      {
-                                         "ext":  ".cs",
-                                         "bytes":  6889
+                                         "ext":  ".md",
+                                         "bytes":  7017
                                      },
                                      {
-                                         "ext":  ".md",
-                                         "bytes":  4678
+                                         "ext":  ".cs",
+                                         "bytes":  6889
                                      },
                                      {
                                          "ext":  ".cpp",
@@ -5647,7 +5160,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  87024
+                                          "bytes":  89363
                                       }
                                   ],
                      "git":  {
@@ -5706,6 +5219,55 @@
                              }
                  },
                  {
+                     "id":  "semi-to-stage",
+                     "name":  "Semi to Stage",
+                     "lane":  "product",
+                     "state":  "released",
+                     "parent":  null,
+                     "local_path":  "C:\\Users\\htsou\\CascadeProjects\\semi-to-stage",
+                     "bytes":  1466455,
+                     "files":  33,
+                     "dirs":  14,
+                     "newest_utc":  "2026-11-05T16:24:23.6710298Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".js",
+                                         "bytes":  1085372
+                                     },
+                                     {
+                                         "ext":  ".json",
+                                         "bytes":  243914
+                                     },
+                                     {
+                                         "ext":  ".ts",
+                                         "bytes":  59822
+                                     },
+                                     {
+                                         "ext":  ".mjs",
+                                         "bytes":  29106
+                                     },
+                                     {
+                                         "ext":  ".png",
+                                         "bytes":  22915
+                                     },
+                                     {
+                                         "ext":  ".html",
+                                         "bytes":  13119
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  1466455
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  true,
+                                 "dirty":  1,
+                                 "branch":  "master"
+                             }
+                 },
+                 {
                      "id":  "living-earth",
                      "name":  "Living Earth (working title)",
                      "lane":  "r-d",
@@ -5746,6 +5308,55 @@
                                       {
                                           "name":  "(root)",
                                           "bytes":  22934210
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  true,
+                                 "dirty":  0,
+                                 "branch":  "master"
+                             }
+                 },
+                 {
+                     "id":  "veritas",
+                     "name":  "Veritas",
+                     "lane":  "r-d",
+                     "state":  "spike",
+                     "parent":  null,
+                     "local_path":  "C:\\Users\\htsou\\CascadeProjects\\veritas",
+                     "bytes":  96637,
+                     "files":  17,
+                     "dirs":  7,
+                     "newest_utc":  "2026-11-02T21:40:34.5135038Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".json",
+                                         "bytes":  60611
+                                     },
+                                     {
+                                         "ext":  ".mjs",
+                                         "bytes":  14398
+                                     },
+                                     {
+                                         "ext":  ".ts",
+                                         "bytes":  10240
+                                     },
+                                     {
+                                         "ext":  ".html",
+                                         "bytes":  6116
+                                     },
+                                     {
+                                         "ext":  ".md",
+                                         "bytes":  5215
+                                     },
+                                     {
+                                         "ext":  ".gitignore",
+                                         "bytes":  57
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  96637
                                       }
                                   ],
                      "git":  {
