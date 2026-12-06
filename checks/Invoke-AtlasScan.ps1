@@ -43,6 +43,12 @@ function Walk-Pruned([string]$path, $acc, [string]$topName) {
   # node_modules/.git never even get enumerated.
   foreach ($item in [IO.Directory]::EnumerateFileSystemEntries($path)) {
     try {
+      # Skip reparse points (symlinks/junctions): [IO.Directory]::Exists
+      # FOLLOWS them, which double-counts e.g. Flutter .plugin_symlinks.
+      # Copilot's indexer sees Dirent.isDirectory()/isFile() = false for
+      # links, so skipping here keeps the two scanners in parity.
+      $attr = [IO.File]::GetAttributes($item)
+      if ($attr -band [IO.FileAttributes]::ReparsePoint) { continue }
       if ([IO.Directory]::Exists($item)) {
         $name = [IO.Path]::GetFileName($item)
         if ($script:Prune -contains $name) { continue }
