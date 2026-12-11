@@ -1,11 +1,11 @@
 {
-    "generated_utc":  "2026-12-09T23:01:53.1700351Z",
+    "generated_utc":  "2026-12-11T20:17:50.2767192Z",
     "ops_repo":  "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops",
-    "entities":  121,
-    "skipped_no_path":  28,
+    "entities":  130,
+    "skipped_no_path":  40,
     "errors":  0,
-    "total_bytes":  128014910039,
-    "total_files":  764609,
+    "total_bytes":  112685116418,
+    "total_files":  639913,
     "excluded":  ".git node_modules bin obj .vs dist out",
     "rows":  [
                  {
@@ -15,40 +15,40 @@
                      "state":  "archived",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  11933001833,
-                     "files":  98400,
-                     "dirs":  14043,
-                     "newest_utc":  "2026-12-09T22:49:45.9472111Z",
+                     "bytes":  8372182343,
+                     "files":  59613,
+                     "dirs":  10100,
+                     "newest_utc":  "2026-12-11T20:13:14.7195843Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
-                                         "bytes":  1663141312
+                                         "bytes":  1674731520
                                      },
                                      {
                                          "ext":  ".lib",
-                                         "bytes":  1491406222
-                                     },
-                                     {
-                                         "ext":  ".dll",
-                                         "bytes":  1011663572
-                                     },
-                                     {
-                                         "ext":  ".obj",
-                                         "bytes":  943097020
-                                     },
-                                     {
-                                         "ext":  ".exe",
-                                         "bytes":  737426899
+                                         "bytes":  1490680602
                                      },
                                      {
                                          "ext":  ".zip",
-                                         "bytes":  703518076
+                                         "bytes":  697472890
+                                     },
+                                     {
+                                         "ext":  ".dll",
+                                         "bytes":  605833688
+                                     },
+                                     {
+                                         "ext":  ".onnx",
+                                         "bytes":  605500239
+                                     },
+                                     {
+                                         "ext":  ".data",
+                                         "bytes":  605159424
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  11933001833
+                                          "bytes":  8372182343
                                       }
                                   ],
                      "git":  {
@@ -64,40 +64,40 @@
                      "state":  "archived",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  11933001833,
-                     "files":  98400,
-                     "dirs":  14043,
-                     "newest_utc":  "2026-12-09T22:49:45.9472111Z",
+                     "bytes":  8372182343,
+                     "files":  59613,
+                     "dirs":  10100,
+                     "newest_utc":  "2026-12-11T20:13:14.7195843Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
-                                         "bytes":  1663141312
+                                         "bytes":  1674731520
                                      },
                                      {
                                          "ext":  ".lib",
-                                         "bytes":  1491406222
-                                     },
-                                     {
-                                         "ext":  ".dll",
-                                         "bytes":  1011663572
-                                     },
-                                     {
-                                         "ext":  ".obj",
-                                         "bytes":  943097020
-                                     },
-                                     {
-                                         "ext":  ".exe",
-                                         "bytes":  737426899
+                                         "bytes":  1490680602
                                      },
                                      {
                                          "ext":  ".zip",
-                                         "bytes":  703518076
+                                         "bytes":  697472890
+                                     },
+                                     {
+                                         "ext":  ".dll",
+                                         "bytes":  605833688
+                                     },
+                                     {
+                                         "ext":  ".onnx",
+                                         "bytes":  605500239
+                                     },
+                                     {
+                                         "ext":  ".data",
+                                         "bytes":  605159424
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  11933001833
+                                          "bytes":  8372182343
                                       }
                                   ],
                      "git":  {
@@ -1515,7 +1515,7 @@
                      "bytes":  15720125,
                      "files":  431,
                      "dirs":  156,
-                     "newest_utc":  "2026-12-05T21:48:15.1001802Z",
+                     "newest_utc":  "2026-12-11T20:03:16.8490000Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".obj",
@@ -1610,40 +1610,40 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  11933031168,
-                     "files":  98400,
-                     "dirs":  14043,
-                     "newest_utc":  "2026-12-09T22:57:32.1998388Z",
+                     "bytes":  8372182343,
+                     "files":  59613,
+                     "dirs":  10100,
+                     "newest_utc":  "2026-12-11T20:13:14.7195843Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
-                                         "bytes":  1663141312
+                                         "bytes":  1674731520
                                      },
                                      {
                                          "ext":  ".lib",
-                                         "bytes":  1491406222
-                                     },
-                                     {
-                                         "ext":  ".dll",
-                                         "bytes":  1011663572
-                                     },
-                                     {
-                                         "ext":  ".obj",
-                                         "bytes":  943097020
-                                     },
-                                     {
-                                         "ext":  ".exe",
-                                         "bytes":  737426899
+                                         "bytes":  1490680602
                                      },
                                      {
                                          "ext":  ".zip",
-                                         "bytes":  703518076
+                                         "bytes":  697472890
+                                     },
+                                     {
+                                         "ext":  ".dll",
+                                         "bytes":  605833688
+                                     },
+                                     {
+                                         "ext":  ".onnx",
+                                         "bytes":  605500239
+                                     },
+                                     {
+                                         "ext":  ".data",
+                                         "bytes":  605159424
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  11933031168
+                                          "bytes":  8372182343
                                       }
                                   ],
                      "git":  {
@@ -1835,10 +1835,10 @@
                      "state":  "product",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\Desktop\\Sentinal-Doctrine",
-                     "bytes":  331490,
+                     "bytes":  333114,
                      "files":  115,
                      "dirs":  2,
-                     "newest_utc":  "2026-10-25T23:11:21.5620439Z",
+                     "newest_utc":  "2026-12-10T19:27:24.7778624Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".json",
@@ -1846,7 +1846,7 @@
                                      },
                                      {
                                          "ext":  ".md",
-                                         "bytes":  68588
+                                         "bytes":  70212
                                      },
                                      {
                                          "ext":  ".mjs",
@@ -1856,7 +1856,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  331490
+                                          "bytes":  333114
                                       }
                                   ],
                      "git":  {
@@ -2055,7 +2055,7 @@
                      "bytes":  19263374,
                      "files":  851,
                      "dirs":  233,
-                     "newest_utc":  "2026-12-05T21:37:58.4349238Z",
+                     "newest_utc":  "2026-12-11T19:48:49.3030000Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".obj",
@@ -2221,55 +2221,6 @@
                                       {
                                           "name":  "(root)",
                                           "bytes":  2582891
-                                      }
-                                  ],
-                     "git":  {
-                                 "is_repo":  true,
-                                 "dirty":  0,
-                                 "branch":  "main"
-                             }
-                 },
-                 {
-                     "id":  "sh1mtbtw-c",
-                     "name":  "sh1mtbtw (C:)",
-                     "lane":  "private-rd",
-                     "state":  "r-d",
-                     "parent":  "game-tooling",
-                     "local_path":  "C:\\Users\\htsou\\CascadeProjects\\sh1mtbtw",
-                     "bytes":  2292285336,
-                     "files":  33662,
-                     "dirs":  3127,
-                     "newest_utc":  "2026-11-27T17:14:16.8947211Z",
-                     "top_ext":  [
-                                     {
-                                         "ext":  ".exe",
-                                         "bytes":  408165680
-                                     },
-                                     {
-                                         "ext":  ".dll",
-                                         "bytes":  405806332
-                                     },
-                                     {
-                                         "ext":  "(none)",
-                                         "bytes":  366315055
-                                     },
-                                     {
-                                         "ext":  ".png",
-                                         "bytes":  312219471
-                                     },
-                                     {
-                                         "ext":  ".dylib",
-                                         "bytes":  211511360
-                                     },
-                                     {
-                                         "ext":  ".bhc",
-                                         "bytes":  78096243
-                                     }
-                                 ],
-                     "children":  [
-                                      {
-                                          "name":  "(root)",
-                                          "bytes":  2292285336
                                       }
                                   ],
                      "git":  {
@@ -3089,6 +3040,55 @@
                              }
                  },
                  {
+                     "id":  "gameoptimizer",
+                     "name":  "GameOptimizer + Ram clean up suite",
+                     "lane":  "private-rd",
+                     "state":  "r-d",
+                     "parent":  null,
+                     "local_path":  "C:\\Users\\htsou\\Desktop\\Ram clean up",
+                     "bytes":  16519835,
+                     "files":  574,
+                     "dirs":  32,
+                     "newest_utc":  "2026-12-10T18:00:13.4657523Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".py",
+                                         "bytes":  6347920
+                                     },
+                                     {
+                                         "ext":  ".msi",
+                                         "bytes":  2842624
+                                     },
+                                     {
+                                         "ext":  ".obj",
+                                         "bytes":  2217949
+                                     },
+                                     {
+                                         "ext":  ".html",
+                                         "bytes":  1261099
+                                     },
+                                     {
+                                         "ext":  ".json",
+                                         "bytes":  1225238
+                                     },
+                                     {
+                                         "ext":  ".db",
+                                         "bytes":  937984
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  16519835
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  true,
+                                 "dirty":  0,
+                                 "branch":  "master"
+                             }
+                 },
+                 {
                      "id":  "patch-bay",
                      "name":  "Patch Bay",
                      "lane":  "pipeline",
@@ -3524,40 +3524,40 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  11933034072,
-                     "files":  98401,
-                     "dirs":  14043,
-                     "newest_utc":  "2026-12-09T22:58:55.3581230Z",
+                     "bytes":  8372182343,
+                     "files":  59613,
+                     "dirs":  10100,
+                     "newest_utc":  "2026-12-11T20:13:14.7195843Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
-                                         "bytes":  1663141312
+                                         "bytes":  1674731520
                                      },
                                      {
                                          "ext":  ".lib",
-                                         "bytes":  1491406222
-                                     },
-                                     {
-                                         "ext":  ".dll",
-                                         "bytes":  1011663572
-                                     },
-                                     {
-                                         "ext":  ".obj",
-                                         "bytes":  943097020
-                                     },
-                                     {
-                                         "ext":  ".exe",
-                                         "bytes":  737426899
+                                         "bytes":  1490680602
                                      },
                                      {
                                          "ext":  ".zip",
-                                         "bytes":  703518076
+                                         "bytes":  697472890
+                                     },
+                                     {
+                                         "ext":  ".dll",
+                                         "bytes":  605833688
+                                     },
+                                     {
+                                         "ext":  ".onnx",
+                                         "bytes":  605500239
+                                     },
+                                     {
+                                         "ext":  ".data",
+                                         "bytes":  605159424
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  11933034072
+                                          "bytes":  8372182343
                                       }
                                   ],
                      "git":  {
@@ -3573,40 +3573,40 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  11933034685,
-                     "files":  98402,
-                     "dirs":  14044,
-                     "newest_utc":  "2026-12-09T23:00:37.9602784Z",
+                     "bytes":  8372182343,
+                     "files":  59613,
+                     "dirs":  10100,
+                     "newest_utc":  "2026-12-11T20:13:14.7195843Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
-                                         "bytes":  1663141312
+                                         "bytes":  1674731520
                                      },
                                      {
                                          "ext":  ".lib",
-                                         "bytes":  1491406222
-                                     },
-                                     {
-                                         "ext":  ".dll",
-                                         "bytes":  1011663572
-                                     },
-                                     {
-                                         "ext":  ".obj",
-                                         "bytes":  943097020
-                                     },
-                                     {
-                                         "ext":  ".exe",
-                                         "bytes":  737426899
+                                         "bytes":  1490680602
                                      },
                                      {
                                          "ext":  ".zip",
-                                         "bytes":  703518076
+                                         "bytes":  697472890
+                                     },
+                                     {
+                                         "ext":  ".dll",
+                                         "bytes":  605833688
+                                     },
+                                     {
+                                         "ext":  ".onnx",
+                                         "bytes":  605500239
+                                     },
+                                     {
+                                         "ext":  ".data",
+                                         "bytes":  605159424
                                      }
                                  ],
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  11933034685
+                                          "bytes":  8372182343
                                       }
                                   ],
                      "git":  {
@@ -4748,7 +4748,7 @@
                      "bytes":  7910182,
                      "files":  251,
                      "dirs":  272,
-                     "newest_utc":  "2026-12-05T22:03:15.1183030Z",
+                     "newest_utc":  "2026-12-11T19:56:29.2324323Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".apk",
@@ -4783,7 +4783,7 @@
                                   ],
                      "git":  {
                                  "is_repo":  true,
-                                 "dirty":  0,
+                                 "dirty":  1,
                                  "branch":  "main"
                              }
                  },
@@ -4846,7 +4846,7 @@
                      "bytes":  1995311925,
                      "files":  5539,
                      "dirs":  1186,
-                     "newest_utc":  "2026-12-05T21:07:57.1815688Z",
+                     "newest_utc":  "2026-12-11T20:04:19.8000000Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".lib",
@@ -5088,14 +5088,14 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops-atlas",
-                     "bytes":  5284927,
-                     "files":  32,
+                     "bytes":  5549332,
+                     "files":  33,
                      "dirs":  3,
-                     "newest_utc":  "2026-12-06T14:08:18.0548587Z",
+                     "newest_utc":  "2026-12-09T23:01:53.2104420Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".json",
-                                         "bytes":  5248065
+                                         "bytes":  5512470
                                      },
                                      {
                                          "ext":  ".js",
@@ -5121,7 +5121,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  5284927
+                                          "bytes":  5549332
                                       }
                                   ],
                      "git":  {
@@ -5587,30 +5587,30 @@
                      "state":  "spike",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\sentinal-copilot",
-                     "bytes":  1667434698,
-                     "files":  56,
-                     "dirs":  17,
-                     "newest_utc":  "2026-12-09T23:00:37.9602784Z",
+                     "bytes":  1687939229,
+                     "files":  93,
+                     "dirs":  45,
+                     "newest_utc":  "2026-12-11T20:13:14.7160146Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
-                                         "bytes":  1662693376
+                                         "bytes":  1674731520
                                      },
                                      {
                                          "ext":  ".db-wal",
-                                         "bytes":  4218912
+                                         "bytes":  12611352
                                      },
                                      {
                                          "ext":  ".json",
-                                         "bytes":  305470
+                                         "bytes":  307695
                                      },
                                      {
                                          "ext":  ".ts",
-                                         "bytes":  134163
+                                         "bytes":  182512
                                      },
                                      {
                                          "ext":  ".html",
-                                         "bytes":  35684
+                                         "bytes":  38956
                                      },
                                      {
                                          "ext":  ".db-shm",
@@ -5620,13 +5620,454 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  1667434698
+                                          "bytes":  1687939229
                                       }
                                   ],
                      "git":  {
                                  "is_repo":  true,
-                                 "dirty":  5,
+                                 "dirty":  0,
                                  "branch":  "main"
+                             }
+                 },
+                 {
+                     "id":  "cmake-4-3-0-rc1",
+                     "name":  "cmake-4-3-0-rc1",
+                     "lane":  "infra",
+                     "state":  "spike",
+                     "parent":  null,
+                     "local_path":  "D:\\Home Projects\\cmake-4.3.0-rc1",
+                     "bytes":  58156486,
+                     "files":  29033,
+                     "dirs":  2743,
+                     "newest_utc":  "2026-02-19T15:50:24.0000000Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".c",
+                                         "bytes":  14237139
+                                     },
+                                     {
+                                         "ext":  ".cxx",
+                                         "bytes":  10597974
+                                     },
+                                     {
+                                         "ext":  ".cmake",
+                                         "bytes":  9741544
+                                     },
+                                     {
+                                         "ext":  ".h",
+                                         "bytes":  6973686
+                                     },
+                                     {
+                                         "ext":  ".txt",
+                                         "bytes":  5789209
+                                     },
+                                     {
+                                         "ext":  ".rst",
+                                         "bytes":  3806445
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  58156486
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
+                     "id":  "cmake-4-3-0-rc1-windows-x86-64",
+                     "name":  "cmake-4-3-0-rc1-windows-x86-64",
+                     "lane":  "infra",
+                     "state":  "spike",
+                     "parent":  null,
+                     "local_path":  "D:\\Home Projects\\cmake-4.3.0-rc1-windows-x86_64",
+                     "bytes":  63548804,
+                     "files":  8579,
+                     "dirs":  151,
+                     "newest_utc":  "2026-02-19T10:59:02.0000000Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".html",
+                                         "bytes":  32008717
+                                     },
+                                     {
+                                         "ext":  ".qch",
+                                         "bytes":  9150464
+                                     },
+                                     {
+                                         "ext":  ".cmake",
+                                         "bytes":  5193223
+                                     },
+                                     {
+                                         "ext":  ".7",
+                                         "bytes":  4267287
+                                     },
+                                     {
+                                         "ext":  ".txt",
+                                         "bytes":  3608768
+                                     },
+                                     {
+                                         "ext":  ".js",
+                                         "bytes":  3530453
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  63548804
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
+                     "id":  "intro-to-dx12-master",
+                     "name":  "intro-to-dx12-master",
+                     "lane":  "infra",
+                     "state":  "spike",
+                     "parent":  null,
+                     "local_path":  "D:\\Home Projects\\intro-to-dx12-master",
+                     "bytes":  93920508,
+                     "files":  413,
+                     "dirs":  92,
+                     "newest_utc":  "2026-02-18T15:43:56.0000000Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".dds",
+                                         "bytes":  57871568
+                                     },
+                                     {
+                                         "ext":  ".txt",
+                                         "bytes":  26485980
+                                     },
+                                     {
+                                         "ext":  ".m3d",
+                                         "bytes":  3916112
+                                     },
+                                     {
+                                         "ext":  ".bmp",
+                                         "bytes":  3145896
+                                     },
+                                     {
+                                         "ext":  ".cpp",
+                                         "bytes":  1347605
+                                     },
+                                     {
+                                         "ext":  ".hlsl",
+                                         "bytes":  313567
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  93920508
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
+                     "id":  "irnightvision",
+                     "name":  "irnightvision",
+                     "lane":  "infra",
+                     "state":  "spike",
+                     "parent":  null,
+                     "local_path":  "D:\\Home Projects\\irnightvision",
+                     "bytes":  4056263093,
+                     "files":  53109,
+                     "dirs":  4825,
+                     "newest_utc":  "2026-03-04T22:18:42.0000000Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  "(none)",
+                                         "bytes":  1303688918
+                                     },
+                                     {
+                                         "ext":  ".png",
+                                         "bytes":  628869057
+                                     },
+                                     {
+                                         "ext":  ".dll",
+                                         "bytes":  495333148
+                                     },
+                                     {
+                                         "ext":  ".dylib",
+                                         "bytes":  255277363
+                                     },
+                                     {
+                                         "ext":  ".so",
+                                         "bytes":  183507192
+                                     },
+                                     {
+                                         "ext":  ".fbx",
+                                         "bytes":  165202497
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  4056263093
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
+                     "id":  "juce",
+                     "name":  "juce",
+                     "lane":  "infra",
+                     "state":  "spike",
+                     "parent":  null,
+                     "local_path":  "D:\\Home Projects\\JUCE",
+                     "bytes":  281741017,
+                     "files":  7688,
+                     "dirs":  1100,
+                     "newest_utc":  "2026-08-31T04:06:02.2569506Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".obj",
+                                         "bytes":  56493777
+                                     },
+                                     {
+                                         "ext":  ".ilk",
+                                         "bytes":  52137255
+                                     },
+                                     {
+                                         "ext":  ".h",
+                                         "bytes":  43471288
+                                     },
+                                     {
+                                         "ext":  ".exe",
+                                         "bytes":  38580736
+                                     },
+                                     {
+                                         "ext":  ".cpp",
+                                         "bytes":  34253688
+                                     },
+                                     {
+                                         "ext":  ".c",
+                                         "bytes":  9713311
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  281741017
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
+                     "id":  "minhook-detours-main",
+                     "name":  "minhook-detours-main",
+                     "lane":  "infra",
+                     "state":  "spike",
+                     "parent":  null,
+                     "local_path":  "D:\\Home Projects\\minhook-detours-main",
+                     "bytes":  2840828,
+                     "files":  70,
+                     "dirs":  6,
+                     "newest_utc":  "2026-03-01T21:01:54.0000000Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".h",
+                                         "bytes":  2590934
+                                     },
+                                     {
+                                         "ext":  ".c",
+                                         "bytes":  197681
+                                     },
+                                     {
+                                         "ext":  ".vcxproj",
+                                         "bytes":  12878
+                                     },
+                                     {
+                                         "ext":  ".inl",
+                                         "bytes":  9751
+                                     },
+                                     {
+                                         "ext":  ".gitignore",
+                                         "bytes":  6223
+                                     },
+                                     {
+                                         "ext":  ".rc",
+                                         "bytes":  4652
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  2840828
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
+                     "id":  "openxr-sdk-main",
+                     "name":  "openxr-sdk-main",
+                     "lane":  "infra",
+                     "state":  "spike",
+                     "parent":  null,
+                     "local_path":  "D:\\Home Projects\\OpenXR-SDK-main",
+                     "bytes":  4591009,
+                     "files":  431,
+                     "dirs":  57,
+                     "newest_utc":  "2026-08-31T04:05:46.4302181Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".xml",
+                                         "bytes":  1541116
+                                     },
+                                     {
+                                         "ext":  ".h",
+                                         "bytes":  1348423
+                                     },
+                                     {
+                                         "ext":  ".cpp",
+                                         "bytes":  632875
+                                     },
+                                     {
+                                         "ext":  ".md",
+                                         "bytes":  223229
+                                     },
+                                     {
+                                         "ext":  ".in",
+                                         "bytes":  209823
+                                     },
+                                     {
+                                         "ext":  ".txt",
+                                         "bytes":  125589
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  4591009
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
+                     "id":  "tax-sniffer-main",
+                     "name":  "tax-sniffer-main",
+                     "lane":  "infra",
+                     "state":  "spike",
+                     "parent":  null,
+                     "local_path":  "D:\\Home Projects\\tax-sniffer-main",
+                     "bytes":  162850,
+                     "files":  22,
+                     "dirs":  8,
+                     "newest_utc":  "2026-03-01T00:41:52.0000000Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".json",
+                                         "bytes":  130337
+                                     },
+                                     {
+                                         "ext":  ".tsx",
+                                         "bytes":  12067
+                                     },
+                                     {
+                                         "ext":  ".ts",
+                                         "bytes":  9010
+                                     },
+                                     {
+                                         "ext":  ".html",
+                                         "bytes":  8526
+                                     },
+                                     {
+                                         "ext":  ".md",
+                                         "bytes":  1923
+                                     },
+                                     {
+                                         "ext":  ".gitignore",
+                                         "bytes":  514
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  162850
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
+                     "id":  "bunker-builders",
+                     "name":  "Bunker Builders",
+                     "lane":  "r-d",
+                     "state":  "spike",
+                     "parent":  null,
+                     "local_path":  "E:\\CascadeProjects\\Bunker Builders",
+                     "bytes":  168168601,
+                     "files":  2947,
+                     "dirs":  409,
+                     "newest_utc":  "2026-12-11T19:56:49.8569971Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".dll",
+                                         "bytes":  108505416
+                                     },
+                                     {
+                                         "ext":  "(none)",
+                                         "bytes":  15018645
+                                     },
+                                     {
+                                         "ext":  ".png",
+                                         "bytes":  11668952
+                                     },
+                                     {
+                                         "ext":  ".ress",
+                                         "bytes":  6641056
+                                     },
+                                     {
+                                         "ext":  ".cs",
+                                         "bytes":  4718671
+                                     },
+                                     {
+                                         "ext":  ".json",
+                                         "bytes":  3484714
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  168168601
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  true,
+                                 "dirty":  0,
+                                 "branch":  "master"
                              }
                  }
              ],
