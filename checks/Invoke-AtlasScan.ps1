@@ -138,6 +138,13 @@ $json = ConvertTo-Json $snap -Depth 8
 $stamp = (Get-Date).ToUniversalTime().ToString('yyyyMMdd-HHmmss')
 [IO.File]::WriteAllText((Join-Path $outDir "$stamp.json"), $json, [Text.UTF8Encoding]::new($false))
 
+# retention: working tree keeps only the newest snapshot — history lives in
+# git (every scan is committed), so old snapshot files are redundant weight.
+Get-ChildItem $outDir -Filter '*.json' |
+  Sort-Object Name -Descending |
+  Select-Object -Skip 1 |
+  Remove-Item -Force
+
 $mb = [math]::Round($totalBytes/1MB,1)
 "atlas-scan: $($rows.Count) entities | $mb MB | $($edges.Count) contract edges | skipped: $skipped | errors: $errs"
 "  -> latest.json + snapshots\$stamp.json"
