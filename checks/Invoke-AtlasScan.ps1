@@ -123,6 +123,11 @@ foreach ($e in $entities) {
   }
 }
 
+# deterministic output order: rows follow registry-file order which reshuffles
+# on every registry edit — sorted ids make snapshot diffs semantic, not noise
+$rows = @($rows | Sort-Object id)
+$edges = @($edges | Sort-Object { $_.from }, { $_.to }, { $_.contract })
+
 $totalBytes = ($rows | Measure-Object bytes -Sum).Sum
 $snap = [ordered]@{
   generated_utc = (Get-Date).ToUniversalTime().ToString('o')
