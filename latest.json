@@ -1,11 +1,11 @@
 {
-    "generated_utc":  "2026-12-20T18:05:04.6149743Z",
+    "generated_utc":  "2026-12-20T19:02:26.2999164Z",
     "ops_repo":  "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops",
-    "entities":  130,
-    "skipped_no_path":  40,
+    "entities":  138,
+    "skipped_no_path":  42,
     "errors":  0,
-    "total_bytes":  126495330455,
-    "total_files":  827420,
+    "total_bytes":  129492504729,
+    "total_files":  886080,
     "excluded":  ".git node_modules bin obj .vs dist out",
     "rows":  [
                  {
@@ -587,10 +587,10 @@
                      "state":  "archived",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  10955459605,
-                     "files":  96925,
+                     "bytes":  10955485470,
+                     "files":  96933,
                      "dirs":  13022,
-                     "newest_utc":  "2026-12-20T17:56:22.5796988Z",
+                     "newest_utc":  "2026-12-20T18:56:40.0198974Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
@@ -620,13 +620,54 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  10955459605
+                                          "bytes":  10955485470
                                       }
                                   ],
                      "git":  {
                                  "is_repo":  false,
                                  "dirty":  0,
                                  "branch":  null
+                             }
+                 },
+                 {
+                     "id":  "blender-pipeline",
+                     "name":  "Blender Pipeline",
+                     "lane":  "archived",
+                     "state":  "archived",
+                     "parent":  null,
+                     "local_path":  "C:/Users/htsou/CascadeProjects/blender-pipeline",
+                     "bytes":  209379,
+                     "files":  10,
+                     "dirs":  3,
+                     "newest_utc":  "2026-12-19T09:21:58.6171993Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".blend1",
+                                         "bytes":  91663
+                                     },
+                                     {
+                                         "ext":  ".blend",
+                                         "bytes":  91662
+                                     },
+                                     {
+                                         "ext":  ".py",
+                                         "bytes":  26027
+                                     },
+                                     {
+                                         "ext":  ".gitignore",
+                                         "bytes":  27
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  209379
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  true,
+                                 "dirty":  3,
+                                 "branch":  "master"
                              }
                  },
                  {
@@ -1247,6 +1288,55 @@
                              }
                  },
                  {
+                     "id":  "crane-sim",
+                     "name":  "Crane Sim",
+                     "lane":  "archived",
+                     "state":  "archived",
+                     "parent":  null,
+                     "local_path":  "C:/Users/htsou/CascadeProjects/crane-sim",
+                     "bytes":  2120819882,
+                     "files":  36533,
+                     "dirs":  2795,
+                     "newest_utc":  "2026-12-19T23:54:59.6464003Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".dll",
+                                         "bytes":  460905672
+                                     },
+                                     {
+                                         "ext":  "(none)",
+                                         "bytes":  384176083
+                                     },
+                                     {
+                                         "ext":  ".png",
+                                         "bytes":  332016159
+                                     },
+                                     {
+                                         "ext":  ".dylib",
+                                         "bytes":  152435072
+                                     },
+                                     {
+                                         "ext":  ".so",
+                                         "bytes":  120170528
+                                     },
+                                     {
+                                         "ext":  ".bhc",
+                                         "bytes":  96169244
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  2120819882
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
                      "id":  "dayztry1",
                      "name":  "DayzTry1",
                      "lane":  "private-rd",
@@ -1672,16 +1762,49 @@
                              }
                  },
                  {
+                     "id":  "gameproject-scaffolder",
+                     "name":  "New-GameProject Scaffolder",
+                     "lane":  "infra",
+                     "state":  "spike",
+                     "parent":  null,
+                     "local_path":  "C:/Users/htsou/CascadeProjects/sentinal-ops/tools",
+                     "bytes":  31054,
+                     "files":  9,
+                     "dirs":  0,
+                     "newest_utc":  "2026-12-12T02:23:27.9841449Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".mjs",
+                                         "bytes":  17679
+                                     },
+                                     {
+                                         "ext":  ".ps1",
+                                         "bytes":  13375
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  31054
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
                      "id":  "game-tooling",
                      "name":  "Game tooling (private R\u0026D)",
                      "lane":  "private-rd",
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  10955459605,
-                     "files":  96925,
+                     "bytes":  10955485470,
+                     "files":  96933,
                      "dirs":  13022,
-                     "newest_utc":  "2026-12-20T17:56:22.5796988Z",
+                     "newest_utc":  "2026-12-20T18:56:40.0198974Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
@@ -1711,7 +1834,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  10955459605
+                                          "bytes":  10955485470
                                       }
                                   ],
                      "git":  {
@@ -3175,10 +3298,10 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  10955459605,
-                     "files":  96925,
+                     "bytes":  10955485470,
+                     "files":  96933,
                      "dirs":  13022,
-                     "newest_utc":  "2026-12-20T17:56:22.5796988Z",
+                     "newest_utc":  "2026-12-20T18:56:40.0198974Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
@@ -3208,7 +3331,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  10955459605
+                                          "bytes":  10955485470
                                       }
                                   ],
                      "git":  {
@@ -3270,7 +3393,7 @@
                      "id":  "nameguard",
                      "name":  "NameGuard",
                      "lane":  "product",
-                     "state":  "product",
+                     "state":  "released",
                      "parent":  null,
                      "local_path":  "E:\\CascadeProjects\\NameGuard",
                      "bytes":  515767,
@@ -3517,15 +3640,15 @@
                      "lane":  "pipeline",
                      "state":  "r-d",
                      "parent":  null,
-                     "local_path":  "E:\\CascadeProjects\\NrS",
-                     "bytes":  171397,
-                     "files":  24,
+                     "local_path":  "C:/Users/htsou/CascadeProjects/NrS",
+                     "bytes":  235456,
+                     "files":  32,
                      "dirs":  0,
-                     "newest_utc":  "2026-05-14T12:53:50.5118121Z",
+                     "newest_utc":  "2026-11-27T16:18:22.9086067Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".ps1",
-                                         "bytes":  136565
+                                         "bytes":  200624
                                      },
                                      {
                                          "ext":  ".md",
@@ -3539,7 +3662,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  171397
+                                          "bytes":  235456
                                       }
                                   ],
                      "git":  {
@@ -3735,10 +3858,10 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  10955459605,
-                     "files":  96925,
+                     "bytes":  10955485470,
+                     "files":  96933,
                      "dirs":  13022,
-                     "newest_utc":  "2026-12-20T17:56:22.5796988Z",
+                     "newest_utc":  "2026-12-20T18:56:40.0198974Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
@@ -3768,7 +3891,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  10955459605
+                                          "bytes":  10955485470
                                       }
                                   ],
                      "git":  {
@@ -3876,6 +3999,35 @@
                              }
                  },
                  {
+                     "id":  "other-app-thing",
+                     "name":  "Other App Thing (design docs)",
+                     "lane":  "archived",
+                     "state":  "archived",
+                     "parent":  null,
+                     "local_path":  "C:/Users/htsou/CascadeProjects/other app thing",
+                     "bytes":  38133,
+                     "files":  3,
+                     "dirs":  0,
+                     "newest_utc":  "2026-05-25T13:00:20.4032365Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".md",
+                                         "bytes":  38133
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  38133
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
                      "id":  "patch-bay",
                      "name":  "Patch Bay",
                      "lane":  "pipeline",
@@ -3974,6 +4126,55 @@
                              }
                  },
                  {
+                     "id":  "phone-thing",
+                     "name":  "Phone Thing",
+                     "lane":  "archived",
+                     "state":  "archived",
+                     "parent":  null,
+                     "local_path":  "C:/Users/htsou/CascadeProjects/Phone thing",
+                     "bytes":  866626250,
+                     "files":  21496,
+                     "dirs":  4558,
+                     "newest_utc":  "2026-12-20T14:58:33.5065178Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".zip",
+                                         "bytes":  212993229
+                                     },
+                                     {
+                                         "ext":  ".html",
+                                         "bytes":  173802405
+                                     },
+                                     {
+                                         "ext":  ".apk",
+                                         "bytes":  170761736
+                                     },
+                                     {
+                                         "ext":  ".jar",
+                                         "bytes":  145922516
+                                     },
+                                     {
+                                         "ext":  ".dex",
+                                         "bytes":  58852136
+                                     },
+                                     {
+                                         "ext":  ".pdf",
+                                         "bytes":  36221624
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  866626250
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
                      "id":  "quest-low-light",
                      "name":  "Quest Low-Light Vision",
                      "lane":  "pipeline",
@@ -4020,6 +4221,43 @@
                                  "is_repo":  true,
                                  "dirty":  0,
                                  "branch":  "main"
+                             }
+                 },
+                 {
+                     "id":  "rdma-audio",
+                     "name":  "RDMA Audio",
+                     "lane":  "archived",
+                     "state":  "archived",
+                     "parent":  null,
+                     "local_path":  "C:/Users/htsou/CascadeProjects/RDMA AUDIO",
+                     "bytes":  202605,
+                     "files":  31,
+                     "dirs":  3,
+                     "newest_utc":  "2026-06-03T00:06:39.0217037Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".rs",
+                                         "bytes":  194019
+                                     },
+                                     {
+                                         "ext":  ".md",
+                                         "bytes":  7716
+                                     },
+                                     {
+                                         "ext":  ".toml",
+                                         "bytes":  870
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  202605
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
                              }
                  },
                  {
@@ -4323,14 +4561,14 @@
                      "state":  "r-d",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops-atlas",
-                     "bytes":  635694,
+                     "bytes":  637308,
                      "files":  14,
                      "dirs":  3,
-                     "newest_utc":  "2026-12-12T01:56:20.7420794Z",
+                     "newest_utc":  "2026-12-20T18:05:04.6347306Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".json",
-                                         "bytes":  598288
+                                         "bytes":  599902
                                      },
                                      {
                                          "ext":  ".js",
@@ -4356,7 +4594,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  635694
+                                          "bytes":  637308
                                       }
                                   ],
                      "git":  {
@@ -4375,7 +4613,7 @@
                      "bytes":  1675342974,
                      "files":  106,
                      "dirs":  57,
-                     "newest_utc":  "2026-12-20T17:08:55.3910364Z",
+                     "newest_utc":  "2026-12-20T18:11:54.5530010Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
@@ -4597,10 +4835,10 @@
                      "state":  "product",
                      "parent":  null,
                      "local_path":  "D:\\Home Projects\\Sentinal-Systems-website",
-                     "bytes":  1888472791,
-                     "files":  86,
-                     "dirs":  15,
-                     "newest_utc":  "2026-12-04T22:36:46.0128564Z",
+                     "bytes":  1888505821,
+                     "files":  106,
+                     "dirs":  20,
+                     "newest_utc":  "2026-12-20T18:54:32.3068227Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".exe",
@@ -4630,7 +4868,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  1888472791
+                                          "bytes":  1888505821
                                       }
                                   ],
                      "git":  {
@@ -5842,16 +6080,102 @@
                              }
                  },
                  {
+                     "id":  "win11-lean",
+                     "name":  "Win11 Lean",
+                     "lane":  "r-d",
+                     "state":  "r-d",
+                     "parent":  null,
+                     "local_path":  "C:/Users/htsou/CascadeProjects/win11-lean",
+                     "bytes":  2347578,
+                     "files":  22,
+                     "dirs":  3,
+                     "newest_utc":  "2026-12-16T13:00:26.2963109Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".json",
+                                         "bytes":  2302270
+                                     },
+                                     {
+                                         "ext":  ".ps1",
+                                         "bytes":  42738
+                                     },
+                                     {
+                                         "ext":  ".md",
+                                         "bytes":  2570
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  2347578
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  true,
+                                 "dirty":  10,
+                                 "branch":  "master"
+                             }
+                 },
+                 {
+                     "id":  "windows-assistant-clippy",
+                     "name":  "Windows Assistant (Modern Clippy)",
+                     "lane":  "archived",
+                     "state":  "archived",
+                     "parent":  null,
+                     "local_path":  "C:/Users/htsou/CascadeProjects/Windows Assistant - A Modern Clippy",
+                     "bytes":  6671365,
+                     "files":  488,
+                     "dirs":  80,
+                     "newest_utc":  "2026-05-18T22:01:54.5180469Z",
+                     "top_ext":  [
+                                     {
+                                         "ext":  ".py",
+                                         "bytes":  4599995
+                                     },
+                                     {
+                                         "ext":  ".exe",
+                                         "bytes":  1554012
+                                     },
+                                     {
+                                         "ext":  ".pem",
+                                         "bytes":  272441
+                                     },
+                                     {
+                                         "ext":  "(none)",
+                                         "bytes":  140016
+                                     },
+                                     {
+                                         "ext":  ".txt",
+                                         "bytes":  45755
+                                     },
+                                     {
+                                         "ext":  ".apache",
+                                         "bytes":  20348
+                                     }
+                                 ],
+                     "children":  [
+                                      {
+                                          "name":  "(root)",
+                                          "bytes":  6671365
+                                      }
+                                  ],
+                     "git":  {
+                                 "is_repo":  false,
+                                 "dirty":  0,
+                                 "branch":  null
+                             }
+                 },
+                 {
                      "id":  "windsurf-spikes",
                      "name":  "Assorted spikes",
                      "lane":  "archived",
                      "state":  "archived",
                      "parent":  null,
                      "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-                     "bytes":  10955459605,
-                     "files":  96925,
+                     "bytes":  10955485470,
+                     "files":  96933,
                      "dirs":  13022,
-                     "newest_utc":  "2026-12-20T17:56:22.5796988Z",
+                     "newest_utc":  "2026-12-20T18:56:40.0198974Z",
                      "top_ext":  [
                                      {
                                          "ext":  ".db",
@@ -5881,7 +6205,7 @@
                      "children":  [
                                       {
                                           "name":  "(root)",
-                                          "bytes":  10955459605
+                                          "bytes":  10955485470
                                       }
                                   ],
                      "git":  {
