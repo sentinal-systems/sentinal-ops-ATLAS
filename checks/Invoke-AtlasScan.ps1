@@ -38,6 +38,39 @@ Write-Host "loaded $($entities.Count) entities from $regDir"
 #  never a Sentinal artifact, removed from the registry, kept out of scans)
 $script:Prune = @('.git','node_modules','bin','obj','.vs','dist','out','__pycache__','.next','target','007 First Light')
 
+
+# --- scan throttle (egate-derived, read-side) - 2026-12-25 ----------------
+# the scan fleet killed its first run by flooding the seagate external:
+# sustained random enumeration across millions of files errored the drive
+# layer and both processes died silently. remediation per operator canon:
+# smaller batches, do not flood. drive-class aware - c: is nvme and needs
+# nothing; everything else gets paced. error-driven backoff: io exceptions
+# escalate pacing (aimd shape, inherited from the cookers egate).
+$script:PaceMs = 0          # adaptive, grows on io errors, decays on health
+$script:WalkTicks = 0       # directories enumerated since last pace check
+$script:IoErrors = 0
+
+function Drive-Class([string]$path) {
+  try {
+    $root = [IO.Path]::GetPathRoot($path)
+    $di = [IO.DriveInfo]$root
+    if ($root -like 'C:*') { return 'system' }
+    if ($di.DriveType -eq 'Fixed') { return 'fixed' }
+    return 'external'
+  } catch { return 'external' }
+}
+
+function Scan-Pace([string]$driveClass) {
+  if ($driveClass -eq 'system') { return }
+  $script:WalkTicks++
+  # batch rhythm: check pacing every 250 directories, not every one -
+  # per-directory sleeps would dominate scan time even when healthy
+  if (($script:WalkTicks % 250) -ne 0) { return }
+  $base = if ($driveClass -eq 'fixed') { 50 } else { 150 }
+  $ms = $base + $script:PaceMs
+  if ($ms -gt 0) { Start-Sleep -Milliseconds $ms }
+}
+
 function Walk-Pruned([string]$path, $acc, [string]$topName) {
   # Manual recursive walk — prunes noise dirs BEFORE descending so
   # node_modules/.git never even get enumerated.
@@ -53,6 +86,7 @@ function Walk-Pruned([string]$path, $acc, [string]$topName) {
         $name = [IO.Path]::GetFileName($item)
         if ($script:Prune -contains $name) { continue }
         $acc.dirs++
+        Scan-Pace $acc.driveClass
         Walk-Pruned $item $acc $(if ($null -eq $topName) { $name } else { $topName })
       } else {
         $fi = [IO.FileInfo]$item
@@ -65,12 +99,16 @@ function Walk-Pruned([string]$path, $acc, [string]$topName) {
         $acc.exts[$ext] += $fi.Length
         if (-not $acc.newest -or $fi.LastWriteTimeUtc -gt $acc.newest) { $acc.newest = $fi.LastWriteTimeUtc }
       }
-    } catch {}
+    } catch {
+      $script:IoErrors++
+      # aimd backoff: errors escalate pacing hard, ceiling 5s per batch
+      $script:PaceMs = [math]::Min($script:PaceMs + 250, 5000)
+    }
   }
 }
 
 function Measure-Tree($path) {
-  $res = [ordered]@{ bytes = 0L; files = 0; dirs = 0; exts = [ordered]@{}; newest = $null; top = [ordered]@{}; children = @() }
+  $res = [ordered]@{ bytes = 0L; files = 0; dirs = 0; exts = [ordered]@{}; newest = $null; top = [ordered]@{}; children = @(); driveClass = (Drive-Class $path) }
   try { Walk-Pruned $path $res $null } catch {}
   $res.children = @($res.top.GetEnumerator() | Sort-Object Value -Desc | Select-Object -First 12 |
     ForEach-Object { [ordered]@{ name = $_.Key; bytes = [long]$_.Value } })
@@ -97,6 +135,12 @@ foreach ($e in $entities) {
     }
     $topExt = @($m.exts.GetEnumerator() | Sort-Object Value -Desc | Select-Object -First 6 |
       ForEach-Object { [ordered]@{ ext = $_.Key; bytes = $_.Value } })
+    # duty-cycle rest at the entity boundary - the batch seam. fixed gets
+    # a beat, external gets a real rest so the drive cache can flush. paced
+    # DOWN by health: no errors seen means the rest shrinks toward floor
+    if ($m.driveClass -eq 'external') { Start-Sleep -Milliseconds (400 + $script:PaceMs) }
+    elseif ($m.driveClass -eq 'fixed') { Start-Sleep -Milliseconds 100 }
+    if ($script:IoErrors -eq 0 -and $script:PaceMs -gt 0) { $script:PaceMs = [math]::Max($script:PaceMs - 100, 0) }
     $rows.Add([PSCustomObject][ordered]@{
       id = $e.id; name = $e.name; lane = $e.lane; state = $e.state; parent = $e.parent
       local_path = $lp
@@ -135,6 +179,7 @@ $snap = [ordered]@{
   entities = $rows.Count; skipped_no_path = $skipped; errors = $errs
   total_bytes = [long]$totalBytes; total_files = ($rows | Measure-Object files -Sum).Sum
   excluded = '.git node_modules bin obj .vs dist out'
+  throttle = [ordered]@{ io_errors = $script:IoErrors; final_pace_ms = $script:PaceMs }
   rows = $rows; edges = $edges
 }
 
